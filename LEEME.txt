@@ -1,0 +1,10 @@
+JODOCO - TARJETA WALLET (demo interactiva)
+
+Para GitHub Pages:
+1. Crea un repositorio nuevo (por ejemplo: jodoco-wallet) y sube TODOS los archivos de esta carpeta a la raiz
+   (index.html, logo.png, pattern.jpg, fonts/ y .nojekyll).
+2. En el repositorio: Settings > Pages > Source: "Deploy from a branch" > Branch: main > carpeta /(root) > Save.
+3. En 1-2 minutos tu demo queda en: https://TU-USUARIO.github.io/jodoco-wallet/
+
+Es una demo (mockup interactivo), no una tarjeta real de Apple/Google Wallet.
+Abrela desde el celular para presentarla.
